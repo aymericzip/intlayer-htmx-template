@@ -1,0 +1,16 @@
+
+# dependencies
+/node_modules
+
+# env
+.env
+.env.*
+!.env.template
+
+# build
+dist
+.vercel
+
+.intlayer
+
+bun.lock
