@@ -5,7 +5,7 @@
     "module": "ESNext",
     "target": "ESNext",
     "strict": true,
-    "skipLibCheck": false,
+    "skipLibCheck": true,
     "allowJs": true,
     "checkJs": false,
     "esModuleInterop": true,
