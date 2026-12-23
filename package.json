@@ -6,20 +6,20 @@
   "scripts": {
     "build": "intlayer build",
     "dev": "intlayer build && bun run --watch src/index.ts",
-    "start": "bun run src/index.ts",
     "i18n:fill": "intlayer fill",
-    "i18n:test": "intlayer test"
+    "i18n:test": "intlayer test",
+    "start": "bun run src/index.ts"
   },
   "dependencies": {
     "cookie-parser": "1.4.7",
-    "express": "5.2.1",
-    "express-intlayer": "latest",
-    "intlayer": "latest"
+    "express": "5.3.0",
+    "express-intlayer": "canary",
+    "intlayer": "canary"
   },
   "devDependencies": {
-    "@types/cookie-parser": "1.4.9",
+    "@types/cookie-parser": "1.4.10",
     "@types/express": "5.0.6",
-    "@types/node": "26.4.0",
-    "typescript": "6.0.3"
+    "@types/node": "^26",
+    "typescript": "7.1.2"
   }
 }
