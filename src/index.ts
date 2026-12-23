@@ -69,3 +69,6 @@ app.post('/locale', (req, res) => {
 });
 
 app.listen(PORT, () => console.log(`Listening on port ${PORT}`));
+
+// Vercel runs the exported app, `bun start` listens on its own port
+export default app;
