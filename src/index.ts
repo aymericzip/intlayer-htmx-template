@@ -2,7 +2,7 @@ import cookieParser from 'cookie-parser';
 import express, { type Express, type Response } from 'express';
 import { intlayer } from 'express-intlayer';
 import { isDeclaredLocale, type Locale } from 'intlayer';
-import { renderBody, renderCart, renderPage } from './views';
+import { renderBody, renderCart, renderPage } from './views.js';
 
 const PORT = Number(process.env['PORT'] ?? 3000);
 const LOCALE_COOKIE = 'INTLAYER_LOCALE';
