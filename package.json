@@ -13,8 +13,8 @@
   "dependencies": {
     "cookie-parser": "1.4.7",
     "express": "5.3.0",
-    "express-intlayer": "^10.0.0-canary.0",
-    "intlayer": "^10.0.0-canary.0"
+    "express-intlayer": "canary",
+    "intlayer": "canary"
   },
   "devDependencies": {
     "@types/cookie-parser": "1.4.10",
